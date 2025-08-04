@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shorter</title>
+</head>
+<body>
+{{if .Status}}
+{{.Status}}
+{{end}}
+{{if. Url}}
+Сокращенная ссылка ({{.Url}}) <input maxlength="255" type="url" value="http://localhost:8181/{{.key}}">
+{{else}}
+<br>
+<from action="/" name=f, method="POST">
+    <input maxlength="1024" size="70" name="url" value = "", title="Url">
+    <input type="submit" value = "Сократить" name="qr">
+</from>
+<br>
+{{end}}
+</body>
+</html>
